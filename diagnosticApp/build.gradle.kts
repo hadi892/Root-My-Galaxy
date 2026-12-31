@@ -1,9 +1,6 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    dependencies {
-        implementation("androidx.activity:activity-ktx:1.13.0")
-    }
 }
 
 android {
@@ -26,4 +23,8 @@ android {
     kotlinOptions {
         jvmTarget = "21"
     }
+}
+
+dependencies {
+    implementation("androidx.activity:activity-ktx:1.13.0")
 }
