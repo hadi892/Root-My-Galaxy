@@ -28,7 +28,7 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
         with:
-          packages: 'platform-tools platforms;android-35 cmake;3.22.1'
+          packages: 'platform-tools platforms;android-37 cmake;3.22.1'
           accept-android-sdk-licenses: true
 
       - name: Setup NDK
@@ -45,7 +45,7 @@ jobs:
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: app-debug
-          path: app/build/outputs/apk/debug/*.apk
+          name: gta9p-diagnostic-and-rootmygalaxy-debug
+          path: |\n            app/build/outputs/apk/debug/*.apk\n            diagnosticApp/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 14
