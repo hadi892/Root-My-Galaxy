@@ -1,6 +1,6 @@
 package dev.hadi892.gta9pdiagnostic
 
-import android.app.Activity
+import androidx.activity.ComponentActivity
 import android.os.Build
 import android.os.Bundle
 import android.content.Intent
@@ -15,7 +15,7 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private lateinit var report: String
 
     private val saveReport = registerForActivityResult(
